@@ -11,14 +11,14 @@
 
 I'm a Computer Science student at Purdue University working toward my bachelor's degree with experience in Python, C, Java, web development, and IoT projects. I'm passionate about AI, software development, and contributing to open-source.
 
-- 🔭 Currently working on **[Ryska](https://github.com/reposketched/ryska)** — a toy lightweight UCI chess engine written in C - play against it on **[lichess.org](https://lichess.org/@/shogunBOT)**!
-- 🌱 Learning advanced AI/ML, web frameworks, and low-level programming
-- 💬 Ask me about Python, C, Flask/Django, chess engine design, or IoT.
-- ⚡ Fun fact: I've built a lightweight chess engine (~1000 Elo) and an IoT smart dustbin for dietary analysis.
+- Currently working on **[Ryska](https://github.com/reposketched/ryska)** — a toy lightweight UCI chess engine written in C - play against it on **[lichess.org](https://lichess.org/@/shogunBOT)**!
+- Learning advanced AI/ML, web frameworks, and low-level programming
+- Ask me about Python, C, Flask/Django, chess engine design, or IoT.
+- Fun fact: I've built a lightweight chess engine (~1000 Elo) and an IoT smart dustbin for dietary analysis.
 
 ---
 
-## 🛠 Languages & Tools
+## Languages & Tools
 
 <p>
   <a href="https://www.python.org/"><img alt="Python" src="https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white" /></a>
@@ -44,7 +44,7 @@ I'm a Computer Science student at Purdue University working toward my bachelor's
 
 ---
 
-## 🛠 IDEs
+## IDEs
 
 <p>
   <img src="https://img.shields.io/badge/PyCharm-000000?style=for-the-badge&logo=pycharm&logoColor=white" />
@@ -55,14 +55,6 @@ I'm a Computer Science student at Purdue University working toward my bachelor's
   <img src="https://img.shields.io/badge/Nano-4EAA25?style=for-the-badge&logo=nano&logoColor=white" />
   <img src="https://img.shields.io/badge/Emacs-000000?style=for-the-badge&logo=gnu-emacs&logoColor=white" />
 </p>
-
----
-
-## ☕ Support Me
-
-If you like my work, buy me a coffee! 🥺  
-
-<a href="https://www.buymeacoffee.com/reposketched" target="_blank"><img src="https://cdn.buymeacoffee.com/buttons/v2/default-red.png" alt="Buy Me A Coffee" width="150"></a>
 
 ---
 
